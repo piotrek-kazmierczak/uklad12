@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Układ Z Nagłówkiem i Nawigacją</title>
+    <style>
+        body {
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            height: 100vh;
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            width: 800px;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            border-left: 1px solid black;
+            border-right: 1px solid black;
+        }
+
+        .header {
+            height: 70px;
+            border-top: 1px solid black;
+            border-bottom: 1px solid black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-weight: bold;
+        }
+
+        .nav-block {
+            height: 50px;
+            border-bottom: 1px solid black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-weight: bold;
+        }
+
+        .main-content-wrapper {
+            display: flex;
+            flex-grow: 1; /* Wypełnia resztę wysokości */
+            border-bottom: 1px solid black;
+        }
+
+        .left-section {
+            width: 60%; /* Sekcja lewa jest szersza */
+            height: 100%;
+            border-right: 1px solid black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        .right-section {
+            width: 40%; /* Sekcja prawa jest węższa */
+            height: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        .footer {
+            height: 70px;
+            border-bottom: 1px solid black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="header">Blok nagłówkowy</div>
+        
+        <div class="nav-block">Blok nawigacyjny</div>
+        
+        <div class="main-content-wrapper">
+            <div class="left-section">Sekcja lewa</div>
+            
+            <div class="right-section">Sekcja prawa</div>
+        </div>
+
+        <div class="footer">Blok stopki</div>
+    </div>
+
+</body>
+</html>
